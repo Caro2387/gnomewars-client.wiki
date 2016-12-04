@@ -2,9 +2,17 @@ Initially, the group was divided into two parts: One group that would manage all
 
 The communication protocol is TCP, which is Transmission Control Protocol. This type of networking is a reliable protocol, as it sends the data ordered and checks every data package which goes through the network, and if a package does not arrive it resends the data package - this makes for a slower data stream as the protocol checks every single one of the data packages. 
 
-However, due to some struggles with networking in Unity. our group had to re-do the division of work, and thus everyone in group did things both on the server and the client.
-It was also very hard to divide the code evenly between six people, and still maintain a proper 
+However, due to some struggles with networking in Unity. our group had to re-do the division of work, and thus everyone in group did things both on the server and the client. 
+
+It was also very hard to divide the code evenly between six people, and still maintain a proper workflow. 
 It should also be noted that everyone did work, that in the end could not used in the final implementation (This can be found on Github). 
+
+The group also had multible problems with github: 
+- Sometimes there github refused to syncronise 
+- People had problems with committing which resulted in members losing code 
+- This resulted in the group using a great deal of time trying to work these problems out
+Finally the group decided to ditch github, and work together, with each member contributing to the code with methods. 
+This is also the reason while the last pushes were made the way they were - Due to problems with Github. 
 
 This was how the implementation was done:
 
